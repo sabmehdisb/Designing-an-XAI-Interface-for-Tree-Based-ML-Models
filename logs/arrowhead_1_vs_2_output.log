@@ -1,0 +1,1422 @@
+python path: /home/***/***/xai24/pyxai-xai
+pwd: /home/***/***/xai24/pyxai-xai
+var1 arrowhead_1_vs_2
+N =  100000
+Create AI:  RF
+data:
+           V1        V2        V3  ...      V248      V249  label
+0   -1.794237 -1.790258 -1.754935  ... -1.798626 -1.800135      1
+1   -1.836814 -1.805000 -1.772340  ... -1.822253 -1.825593      1
+2   -1.716805 -1.684893 -1.655931  ... -1.759491 -1.760974      1
+3   -1.632390 -1.612929 -1.584182  ... -1.741717 -1.730095      1
+4   -1.816626 -1.802523 -1.786596  ... -1.773248 -1.803841      1
+..        ...       ...       ...  ...       ...       ...    ...
+125 -1.822614 -1.809893 -1.794134  ... -1.797664 -1.812440      0
+126 -1.843246 -1.820073 -1.776584  ... -1.894403 -1.897104      1
+127 -1.660184 -1.634935 -1.606142  ... -1.661157 -1.662518      0
+128 -1.849687 -1.833179 -1.797872  ... -1.864034 -1.879885      1
+129 -1.778375 -1.759428 -1.701133  ... -1.798544 -1.801050      0
+
+[130 rows x 250 columns]
+--------------   Information   ---------------
+Dataset name: ../datasets/arrowhead_1_vs_2.csv
+nFeatures (nAttributes, with the labels): 250
+nInstances (nObservations): 130
+nLabels: 2
+---------------   Evaluation   ---------------
+method: HoldOut
+output: RF
+learner_type: Classification
+learner_options: {'min_samples_split': 0.5, 'max_depth': None, 'random_state': 123}
+---------   Evaluation Information   ---------
+For the evaluation number 0:
+metrics:
+   accuracy: 74.72527472527473
+   precision: 88.57142857142857
+   recall: 62.0
+   f1_score: 72.94117647058825
+   specificity: 90.2439024390244
+   true_positive: 31
+   true_negative: 37
+   false_positive: 4
+   false_negative: 19
+   sklearn_confusion_matrix: [[37, 4], [19, 31]]
+nTraining instances: 39
+nTest instances: 91
+
+---------------   Explainer   ----------------
+For the evaluation number 0:
+**Random Forest Model**
+nClasses: 2
+nTrees: 100
+nVariables: 104
+
+---------   Theory Feature Types   -----------
+Before the one-hot encoding of categorical features:
+Numerical features: 249
+Categorical features: 0
+Binary features: 0
+Number of features: 249
+Characteristics of categorical features: {}
+
+Number of used features in the model (before the encoding of categorical features): 64
+Number of used features in the model (after the encoding of categorical features): 64
+----------------------------------------------
+---------------   Instances   ----------------
+number of instances selected: 91
+----------------------------------------------
+Total instances: 130
+Total training instances: 39
+Total user_instances: 22
+Total interaction_instances: 22
+Total test_instances: 46
+type: <class 'model.Model'>
+nb positive rules 5
+nb negative rules 10
+nTrees IA:  100
+nb: 35
+accuracy IA:  0.7608695652173914
+---------   Theory Feature Types   -----------
+Before the one-hot encoding of categorical features:
+Numerical features: 249
+Categorical features: 0
+Binary features: 0
+Number of features: 249
+Characteristics of categorical features: {}
+
+Number of used features in the model (before the encoding of categorical features): 64
+Number of used features in the model (after the encoding of categorical features): 64
+----------------------------------------------
+new nTrees IA:  1
+nb: 28
+new accuracy IA:  0.6086956521739131
+nb: 28
+nb: 12
+c nb binaries at start: [19, 15, 19, 17, 17, 25, 22, 22, 23, 22, 23, 23, 25, 22, 22]
+c nb features at start: [19, 15, 19, 17, 17, 25, 22, 22, 23, 22, 23, 23, 25, 22, 22]
+
+
+
+user:  None AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 3
+Model - Number of nodes (after rectification): 41
+Model - Number of nodes (after simplification using the theory): 41
+Model - Number of nodes (after elimination of redundant nodes): 41
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 41
+Model - Number of nodes (after rectification): 611
+Model - Number of nodes (after simplification using the theory): 377
+Model - Number of nodes (after elimination of redundant nodes): 329
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 329
+Model - Number of nodes (after rectification): 5429
+Model - Number of nodes (after simplification using the theory): 1253
+Model - Number of nodes (after elimination of redundant nodes): 931
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 931
+Model - Number of nodes (after rectification): 15279
+Model - Number of nodes (after simplification using the theory): 1809
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 4, 'generalisations': 0, 'cases_1': 0, 'cases_2': 0, 'cases_3': 1, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122], 'rectifications_cases': [3, 3, 3, 3]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803]
+
+c nodes: [3, 1405]
+
+c cases: [None, 3]
+user:  None AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 24927
+Model - Number of nodes (after simplification using the theory): 1405
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 19975
+Model - Number of nodes (after simplification using the theory): 1529
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1693
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1809
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 8, 'generalisations': 0, 'cases_1': 0, 'cases_2': 0, 'cases_3': 2, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393]
+
+c nodes: [3, 1405, 1405]
+
+c cases: [None, 3, 3]
+user:  None AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 24927
+Model - Number of nodes (after simplification using the theory): 1405
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 19975
+Model - Number of nodes (after simplification using the theory): 1529
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1693
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1809
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 12, 'generalisations': 0, 'cases_1': 0, 'cases_2': 0, 'cases_3': 3, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884]
+
+c nodes: [3, 1405, 1405, 1405]
+
+c cases: [None, 3, 3, 3]
+user:  None AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 24927
+Model - Number of nodes (after simplification using the theory): 1405
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 19975
+Model - Number of nodes (after simplification using the theory): 1529
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1693
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1809
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 16, 'generalisations': 0, 'cases_1': 0, 'cases_2': 0, 'cases_3': 4, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178]
+
+c nodes: [3, 1405, 1405, 1405, 1405]
+
+c cases: [None, 3, 3, 3, 3]
+user:  None AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 24927
+Model - Number of nodes (after simplification using the theory): 1405
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 19975
+Model - Number of nodes (after simplification using the theory): 1529
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1693
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1809
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 20, 'generalisations': 0, 'cases_1': 0, 'cases_2': 0, 'cases_3': 5, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405]
+
+c cases: [None, 3, 3, 3, 3, 3]
+user:  None AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 24927
+Model - Number of nodes (after simplification using the theory): 1405
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 19975
+Model - Number of nodes (after simplification using the theory): 1529
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1693
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1809
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 24, 'generalisations': 0, 'cases_1': 0, 'cases_2': 0, 'cases_3': 6, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405]
+
+c cases: [None, 3, 3, 3, 3, 3, 3]
+user:  None AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 24927
+Model - Number of nodes (after simplification using the theory): 1405
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 19975
+Model - Number of nodes (after simplification using the theory): 1529
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1693
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1809
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 28, 'generalisations': 0, 'cases_1': 0, 'cases_2': 0, 'cases_3': 7, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3]
+user:  None AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 24927
+Model - Number of nodes (after simplification using the theory): 1405
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 19975
+Model - Number of nodes (after simplification using the theory): 1529
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1693
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1809
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 32, 'generalisations': 0, 'cases_1': 0, 'cases_2': 0, 'cases_3': 8, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384, 1.162691354751587, 2.389993667602539, 2.191760540008545, 2.756077766418457], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929, 8.508870363235474]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3, 3]
+user:  None AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 24927
+Model - Number of nodes (after simplification using the theory): 1405
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 19975
+Model - Number of nodes (after simplification using the theory): 1529
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1693
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1809
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 36, 'generalisations': 0, 'cases_1': 0, 'cases_2': 0, 'cases_3': 9, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384, 1.162691354751587, 2.389993667602539, 2.191760540008545, 2.756077766418457, 1.2540137767791748, 2.4061079025268555, 2.0459978580474854, 2.8787803649902344], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929, 8.508870363235474, 8.593118906021118]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+user:  None AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 24927
+Model - Number of nodes (after simplification using the theory): 1405
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 19975
+Model - Number of nodes (after simplification using the theory): 1529
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1693
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1809
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 40, 'generalisations': 0, 'cases_1': 0, 'cases_2': 0, 'cases_3': 10, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384, 1.162691354751587, 2.389993667602539, 2.191760540008545, 2.756077766418457, 1.2540137767791748, 2.4061079025268555, 2.0459978580474854, 2.8787803649902344, 1.2780389785766602, 2.295152425765991, 2.1902294158935547, 2.870283603668213], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929, 8.508870363235474, 8.593118906021118, 8.641582727432251]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+user:  0 AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 24927
+Model - Number of nodes (after simplification using the theory): 1405
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 19975
+Model - Number of nodes (after simplification using the theory): 1529
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1693
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1809
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 44, 'generalisations': 0, 'cases_1': 0, 'cases_2': 1, 'cases_3': 10, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384, 1.162691354751587, 2.389993667602539, 2.191760540008545, 2.756077766418457, 1.2540137767791748, 2.4061079025268555, 2.0459978580474854, 2.8787803649902344, 1.2780389785766602, 2.295152425765991, 2.1902294158935547, 2.870283603668213, 1.154907464981079, 2.4234299659729004, 2.0508244037628174, 2.897245407104492], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929, 8.508870363235474, 8.593118906021118, 8.641582727432251, 8.534534215927124]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2]
+user:  0 AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 24927
+Model - Number of nodes (after simplification using the theory): 1405
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 19975
+Model - Number of nodes (after simplification using the theory): 1529
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1693
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1809
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 48, 'generalisations': 0, 'cases_1': 0, 'cases_2': 2, 'cases_3': 10, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384, 1.162691354751587, 2.389993667602539, 2.191760540008545, 2.756077766418457, 1.2540137767791748, 2.4061079025268555, 2.0459978580474854, 2.8787803649902344, 1.2780389785766602, 2.295152425765991, 2.1902294158935547, 2.870283603668213, 1.154907464981079, 2.4234299659729004, 2.0508244037628174, 2.897245407104492, 1.1670897006988525, 2.3968544006347656, 2.188420295715332, 2.886209487915039], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929, 8.508870363235474, 8.593118906021118, 8.641582727432251, 8.534534215927124, 8.646354913711548]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2]
+user:  None AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 24927
+Model - Number of nodes (after simplification using the theory): 1405
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 19975
+Model - Number of nodes (after simplification using the theory): 1529
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1693
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 22451
+Model - Number of nodes (after simplification using the theory): 1809
+Model - Number of nodes (after elimination of redundant nodes): 1405
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 52, 'generalisations': 0, 'cases_1': 0, 'cases_2': 2, 'cases_3': 11, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384, 1.162691354751587, 2.389993667602539, 2.191760540008545, 2.756077766418457, 1.2540137767791748, 2.4061079025268555, 2.0459978580474854, 2.8787803649902344, 1.2780389785766602, 2.295152425765991, 2.1902294158935547, 2.870283603668213, 1.154907464981079, 2.4234299659729004, 2.0508244037628174, 2.897245407104492, 1.1670897006988525, 2.3968544006347656, 2.188420295715332, 2.886209487915039, 1.1486656665802002, 2.410332202911377, 2.05264949798584, 2.8704867362976074], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929, 8.508870363235474, 8.593118906021118, 8.641582727432251, 8.534534215927124, 8.646354913711548, 8.490294933319092]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 3]
+user:  None AI:  1
+
+-------------- Rectification information:
+decision_rule: (-2, -6, -8, 18, 21, -22, -23, -27, -31, 33, -35, -36, -46, -62, 65, 67, -69, 71, -72, 78, -80, -81, -83, 89, -91)
+Classification Rule - Number of nodes: 51
+Model - Number of nodes: 1405
+Model - Number of nodes (after rectification): 5605
+Model - Number of nodes (after simplification using the theory): 1525
+Model - Number of nodes (after elimination of redundant nodes): 1455
+--------------
+
+-------------- Rectification information:
+decision_rule: (-2, -5, -8, -10, -11, -14, -32, -39, -43, -46, -62, 65, 67, -68, -69, 71, -72, 77, 78, -85, 98, 99)
+Classification Rule - Number of nodes: 45
+Model - Number of nodes: 1455
+Model - Number of nodes (after rectification): 6207
+Model - Number of nodes (after simplification using the theory): 2049
+Model - Number of nodes (after elimination of redundant nodes): 1913
+--------------
+
+-------------- Rectification information:
+decision_rule: (-2, -5, -6, -8, -10, 21, -23, -27, -31, -43, -47, 54, -62, 67, -69, -70, -72, -80, -84, 89, -91, -95, -100)
+Classification Rule - Number of nodes: 47
+Model - Number of nodes: 1913
+Model - Number of nodes (after rectification): 16771
+Model - Number of nodes (after simplification using the theory): 3839
+Model - Number of nodes (after elimination of redundant nodes): 3359
+--------------
+
+-------------- Rectification information:
+decision_rule: (-2, -5, -8, -10, -11, -14, -32, -39, -43, -46, -62, 65, 67, -68, -69, 71, -72, 78, -85, 97, 98, 99)
+Classification Rule - Number of nodes: 45
+Model - Number of nodes: 3359
+Model - Number of nodes (after rectification): 46655
+Model - Number of nodes (after simplification using the theory): 4615
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 56, 'generalisations': 0, 'cases_1': 0, 'cases_2': 2, 'cases_3': 12, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384, 1.162691354751587, 2.389993667602539, 2.191760540008545, 2.756077766418457, 1.2540137767791748, 2.4061079025268555, 2.0459978580474854, 2.8787803649902344, 1.2780389785766602, 2.295152425765991, 2.1902294158935547, 2.870283603668213, 1.154907464981079, 2.4234299659729004, 2.0508244037628174, 2.897245407104492, 1.1670897006988525, 2.3968544006347656, 2.188420295715332, 2.886209487915039, 1.1486656665802002, 2.410332202911377, 2.05264949798584, 2.8704867362976074, 1.5325794219970703, 2.385244369506836, 6.0848472118377686, 6.004997968673706], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929, 8.508870363235474, 8.593118906021118, 8.641582727432251, 8.534534215927124, 8.646354913711548, 8.490294933319092, 16.015763521194458]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 3985]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 3, 3]
+user:  0 AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 32979
+Model - Number of nodes (after simplification using the theory): 4563
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 26875
+Model - Number of nodes (after simplification using the theory): 4685
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 29927
+Model - Number of nodes (after simplification using the theory): 4563
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 29927
+Model - Number of nodes (after simplification using the theory): 4679
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 60, 'generalisations': 0, 'cases_1': 0, 'cases_2': 3, 'cases_3': 12, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384, 1.162691354751587, 2.389993667602539, 2.191760540008545, 2.756077766418457, 1.2540137767791748, 2.4061079025268555, 2.0459978580474854, 2.8787803649902344, 1.2780389785766602, 2.295152425765991, 2.1902294158935547, 2.870283603668213, 1.154907464981079, 2.4234299659729004, 2.0508244037628174, 2.897245407104492, 1.1670897006988525, 2.3968544006347656, 2.188420295715332, 2.886209487915039, 1.1486656665802002, 2.410332202911377, 2.05264949798584, 2.8704867362976074, 1.5325794219970703, 2.385244369506836, 6.0848472118377686, 6.004997968673706, 4.144038915634155, 7.389598369598389, 6.086534023284912, 8.6696937084198], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929, 8.508870363235474, 8.593118906021118, 8.641582727432251, 8.534534215927124, 8.646354913711548, 8.490294933319092, 16.015763521194458, 26.298228979110718]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 3985, 3985]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 3, 3, 2]
+user:  None AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 32979
+Model - Number of nodes (after simplification using the theory): 4563
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 26875
+Model - Number of nodes (after simplification using the theory): 4685
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 29927
+Model - Number of nodes (after simplification using the theory): 4563
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 29927
+Model - Number of nodes (after simplification using the theory): 4679
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 64, 'generalisations': 0, 'cases_1': 0, 'cases_2': 3, 'cases_3': 13, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384, 1.162691354751587, 2.389993667602539, 2.191760540008545, 2.756077766418457, 1.2540137767791748, 2.4061079025268555, 2.0459978580474854, 2.8787803649902344, 1.2780389785766602, 2.295152425765991, 2.1902294158935547, 2.870283603668213, 1.154907464981079, 2.4234299659729004, 2.0508244037628174, 2.897245407104492, 1.1670897006988525, 2.3968544006347656, 2.188420295715332, 2.886209487915039, 1.1486656665802002, 2.410332202911377, 2.05264949798584, 2.8704867362976074, 1.5325794219970703, 2.385244369506836, 6.0848472118377686, 6.004997968673706, 4.144038915634155, 7.389598369598389, 6.086534023284912, 8.6696937084198, 4.295506000518799, 7.43621826171875, 6.081593751907349, 8.608580827713013], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 3, 3, 3, 3]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929, 8.508870363235474, 8.593118906021118, 8.641582727432251, 8.534534215927124, 8.646354913711548, 8.490294933319092, 16.015763521194458, 26.298228979110718, 26.430575370788574]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 3985, 3985, 3985]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 3, 3, 2, 3]
+user:  1 AI:  1
+
+-------------- Rectification information:
+decision_rule: (-2, -6, -8, 18, 21, -22, -23, -27, -31, 33, -35, -36, -46, -62, 65, 67, -69, 71, -72, 78, -80, -81, -83, 89, -91)
+Classification Rule - Number of nodes: 51
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 65485
+Model - Number of nodes (after simplification using the theory): 4055
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (-2, -5, -8, -10, -11, -14, -32, -39, -43, -46, -62, 65, 67, -68, -69, 71, -72, 77, 78, -85, 98, 99)
+Classification Rule - Number of nodes: 45
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 58105
+Model - Number of nodes (after simplification using the theory): 4371
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (-2, -5, -6, -8, -10, 21, -23, -27, -31, -43, -47, 54, -62, 67, -69, -70, -72, -80, -84, 89, -91, -95, -100)
+Classification Rule - Number of nodes: 47
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 60565
+Model - Number of nodes (after simplification using the theory): 4531
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (-2, -5, -8, -10, -11, -14, -32, -39, -43, -46, -62, 65, 67, -68, -69, 71, -72, 78, -85, 97, 98, 99)
+Classification Rule - Number of nodes: 45
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 58105
+Model - Number of nodes (after simplification using the theory): 4615
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 68, 'generalisations': 0, 'cases_1': 0, 'cases_2': 4, 'cases_3': 13, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384, 1.162691354751587, 2.389993667602539, 2.191760540008545, 2.756077766418457, 1.2540137767791748, 2.4061079025268555, 2.0459978580474854, 2.8787803649902344, 1.2780389785766602, 2.295152425765991, 2.1902294158935547, 2.870283603668213, 1.154907464981079, 2.4234299659729004, 2.0508244037628174, 2.897245407104492, 1.1670897006988525, 2.3968544006347656, 2.188420295715332, 2.886209487915039, 1.1486656665802002, 2.410332202911377, 2.05264949798584, 2.8704867362976074, 1.5325794219970703, 2.385244369506836, 6.0848472118377686, 6.004997968673706, 4.144038915634155, 7.389598369598389, 6.086534023284912, 8.6696937084198, 4.295506000518799, 7.43621826171875, 6.081593751907349, 8.608580827713013, 6.582864046096802, 7.447704315185547, 9.939526796340942, 7.4784605503082275], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 3, 3, 3, 3, 2, 2, 2, 2]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929, 8.508870363235474, 8.593118906021118, 8.641582727432251, 8.534534215927124, 8.646354913711548, 8.490294933319092, 16.015763521194458, 26.298228979110718, 26.430575370788574, 31.456200122833252]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 3985, 3985, 3985, 3985]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 3, 3, 2, 3, 2]
+user:  0 AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 32979
+Model - Number of nodes (after simplification using the theory): 4563
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 26875
+Model - Number of nodes (after simplification using the theory): 4685
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 29927
+Model - Number of nodes (after simplification using the theory): 4563
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 29927
+Model - Number of nodes (after simplification using the theory): 4679
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 72, 'generalisations': 0, 'cases_1': 0, 'cases_2': 5, 'cases_3': 13, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384, 1.162691354751587, 2.389993667602539, 2.191760540008545, 2.756077766418457, 1.2540137767791748, 2.4061079025268555, 2.0459978580474854, 2.8787803649902344, 1.2780389785766602, 2.295152425765991, 2.1902294158935547, 2.870283603668213, 1.154907464981079, 2.4234299659729004, 2.0508244037628174, 2.897245407104492, 1.1670897006988525, 2.3968544006347656, 2.188420295715332, 2.886209487915039, 1.1486656665802002, 2.410332202911377, 2.05264949798584, 2.8704867362976074, 1.5325794219970703, 2.385244369506836, 6.0848472118377686, 6.004997968673706, 4.144038915634155, 7.389598369598389, 6.086534023284912, 8.6696937084198, 4.295506000518799, 7.43621826171875, 6.081593751907349, 8.608580827713013, 6.582864046096802, 7.447704315185547, 9.939526796340942, 7.4784605503082275, 4.591534376144409, 7.2714924812316895, 6.672794580459595, 8.816043138504028], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929, 8.508870363235474, 8.593118906021118, 8.641582727432251, 8.534534215927124, 8.646354913711548, 8.490294933319092, 16.015763521194458, 26.298228979110718, 26.430575370788574, 31.456200122833252, 27.361029148101807]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 3985, 3985, 3985, 3985, 3985]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 3, 3, 2, 3, 2, 2]
+user:  0 AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 32979
+Model - Number of nodes (after simplification using the theory): 4563
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 26875
+Model - Number of nodes (after simplification using the theory): 4685
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 29927
+Model - Number of nodes (after simplification using the theory): 4563
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 29927
+Model - Number of nodes (after simplification using the theory): 4679
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 76, 'generalisations': 0, 'cases_1': 0, 'cases_2': 6, 'cases_3': 13, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384, 1.162691354751587, 2.389993667602539, 2.191760540008545, 2.756077766418457, 1.2540137767791748, 2.4061079025268555, 2.0459978580474854, 2.8787803649902344, 1.2780389785766602, 2.295152425765991, 2.1902294158935547, 2.870283603668213, 1.154907464981079, 2.4234299659729004, 2.0508244037628174, 2.897245407104492, 1.1670897006988525, 2.3968544006347656, 2.188420295715332, 2.886209487915039, 1.1486656665802002, 2.410332202911377, 2.05264949798584, 2.8704867362976074, 1.5325794219970703, 2.385244369506836, 6.0848472118377686, 6.004997968673706, 4.144038915634155, 7.389598369598389, 6.086534023284912, 8.6696937084198, 4.295506000518799, 7.43621826171875, 6.081593751907349, 8.608580827713013, 6.582864046096802, 7.447704315185547, 9.939526796340942, 7.4784605503082275, 4.591534376144409, 7.2714924812316895, 6.672794580459595, 8.816043138504028, 4.572740793228149, 7.428695917129517, 6.61793851852417, 8.86240553855896], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929, 8.508870363235474, 8.593118906021118, 8.641582727432251, 8.534534215927124, 8.646354913711548, 8.490294933319092, 16.015763521194458, 26.298228979110718, 26.430575370788574, 31.456200122833252, 27.361029148101807, 27.489917755126953]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 3985, 3985, 3985, 3985, 3985, 3985]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 3, 3, 2, 3, 2, 2, 2]
+user:  None AI:  1
+
+-------------- Rectification information:
+decision_rule: (-2, -6, -8, 18, 21, -22, -23, -27, -31, 33, -35, -36, -46, -62, 65, 67, -69, 71, -72, 78, -80, -81, -83, 89, -91)
+Classification Rule - Number of nodes: 51
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 65485
+Model - Number of nodes (after simplification using the theory): 4055
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (-2, -5, -8, -10, -11, -14, -32, -39, -43, -46, -62, 65, 67, -68, -69, 71, -72, 77, 78, -85, 98, 99)
+Classification Rule - Number of nodes: 45
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 58105
+Model - Number of nodes (after simplification using the theory): 4371
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (-2, -5, -6, -8, -10, 21, -23, -27, -31, -43, -47, 54, -62, 67, -69, -70, -72, -80, -84, 89, -91, -95, -100)
+Classification Rule - Number of nodes: 47
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 60565
+Model - Number of nodes (after simplification using the theory): 4531
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (-2, -5, -8, -10, -11, -14, -32, -39, -43, -46, -62, 65, 67, -68, -69, 71, -72, 78, -85, 97, 98, 99)
+Classification Rule - Number of nodes: 45
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 58105
+Model - Number of nodes (after simplification using the theory): 4615
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 80, 'generalisations': 0, 'cases_1': 0, 'cases_2': 6, 'cases_3': 14, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384, 1.162691354751587, 2.389993667602539, 2.191760540008545, 2.756077766418457, 1.2540137767791748, 2.4061079025268555, 2.0459978580474854, 2.8787803649902344, 1.2780389785766602, 2.295152425765991, 2.1902294158935547, 2.870283603668213, 1.154907464981079, 2.4234299659729004, 2.0508244037628174, 2.897245407104492, 1.1670897006988525, 2.3968544006347656, 2.188420295715332, 2.886209487915039, 1.1486656665802002, 2.410332202911377, 2.05264949798584, 2.8704867362976074, 1.5325794219970703, 2.385244369506836, 6.0848472118377686, 6.004997968673706, 4.144038915634155, 7.389598369598389, 6.086534023284912, 8.6696937084198, 4.295506000518799, 7.43621826171875, 6.081593751907349, 8.608580827713013, 6.582864046096802, 7.447704315185547, 9.939526796340942, 7.4784605503082275, 4.591534376144409, 7.2714924812316895, 6.672794580459595, 8.816043138504028, 4.572740793228149, 7.428695917129517, 6.61793851852417, 8.86240553855896, 6.471480846405029, 7.66761589050293, 9.630617618560791, 7.403171539306641], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929, 8.508870363235474, 8.593118906021118, 8.641582727432251, 8.534534215927124, 8.646354913711548, 8.490294933319092, 16.015763521194458, 26.298228979110718, 26.430575370788574, 31.456200122833252, 27.361029148101807, 27.489917755126953, 31.181530237197876]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 3985, 3985, 3985, 3985, 3985, 3985, 3985]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 3, 3, 2, 3, 2, 2, 2, 3]
+user:  None AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 32979
+Model - Number of nodes (after simplification using the theory): 4563
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 26875
+Model - Number of nodes (after simplification using the theory): 4685
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 29927
+Model - Number of nodes (after simplification using the theory): 4563
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 29927
+Model - Number of nodes (after simplification using the theory): 4679
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 84, 'generalisations': 0, 'cases_1': 0, 'cases_2': 6, 'cases_3': 15, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384, 1.162691354751587, 2.389993667602539, 2.191760540008545, 2.756077766418457, 1.2540137767791748, 2.4061079025268555, 2.0459978580474854, 2.8787803649902344, 1.2780389785766602, 2.295152425765991, 2.1902294158935547, 2.870283603668213, 1.154907464981079, 2.4234299659729004, 2.0508244037628174, 2.897245407104492, 1.1670897006988525, 2.3968544006347656, 2.188420295715332, 2.886209487915039, 1.1486656665802002, 2.410332202911377, 2.05264949798584, 2.8704867362976074, 1.5325794219970703, 2.385244369506836, 6.0848472118377686, 6.004997968673706, 4.144038915634155, 7.389598369598389, 6.086534023284912, 8.6696937084198, 4.295506000518799, 7.43621826171875, 6.081593751907349, 8.608580827713013, 6.582864046096802, 7.447704315185547, 9.939526796340942, 7.4784605503082275, 4.591534376144409, 7.2714924812316895, 6.672794580459595, 8.816043138504028, 4.572740793228149, 7.428695917129517, 6.61793851852417, 8.86240553855896, 6.471480846405029, 7.66761589050293, 9.630617618560791, 7.403171539306641, 4.52081823348999, 7.567549228668213, 6.271295070648193, 8.848710298538208], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929, 8.508870363235474, 8.593118906021118, 8.641582727432251, 8.534534215927124, 8.646354913711548, 8.490294933319092, 16.015763521194458, 26.298228979110718, 26.430575370788574, 31.456200122833252, 27.361029148101807, 27.489917755126953, 31.181530237197876, 27.21688985824585]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 3985, 3985, 3985, 3985, 3985, 3985, 3985, 3985]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 3, 3, 2, 3, 2, 2, 2, 3, 3]
+user:  0 AI:  0
+
+-------------- Rectification information:
+decision_rule: (-3, 4, 5, 15, 19, -24, 26, -33, 36, 44, 47, 63, 74, 76, -77, 84, -92, 94, 102)
+Classification Rule - Number of nodes: 39
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 32979
+Model - Number of nodes (after simplification using the theory): 4563
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, -9, 15, -18, 26, 32, 40, 44, 50, 51, 52, 53, 63, 68, 74)
+Classification Rule - Number of nodes: 31
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 26875
+Model - Number of nodes (after simplification using the theory): 4685
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (4, 5, 19, -24, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, -92, 94, 102)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 29927
+Model - Number of nodes (after simplification using the theory): 4563
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+
+-------------- Rectification information:
+decision_rule: (-3, 5, 15, 26, -33, 40, 42, 51, 56, 63, 74, 76, -77, 87, -92, 94, 103)
+Classification Rule - Number of nodes: 35
+Model - Number of nodes: 3985
+Model - Number of nodes (after rectification): 29927
+Model - Number of nodes (after simplification using the theory): 4679
+Model - Number of nodes (after elimination of redundant nodes): 3985
+--------------
+nb: 29
+nb: 12
+
+--
+c statistics {'n_initial_positives': 5, 'n_initial_negatives': 10, 'rectifications': 88, 'generalisations': 0, 'cases_1': 0, 'cases_2': 7, 'cases_3': 15, 'cases_4': 0, 'cases_5': 0, 'n_positives': 5, 'n_negatives': 10, 'rectifications_times': [0.02986598014831543, 0.30924463272094727, 0.9230132102966309, 2.410182237625122, 1.012955904006958, 2.2847530841827393, 2.165806770324707, 2.884227991104126, 1.2486469745635986, 2.2816388607025146, 2.190743923187256, 2.862210512161255, 1.1374447345733643, 2.3935773372650146, 2.1761891841888428, 2.7787833213806152, 1.2823631763458252, 2.313369035720825, 2.1754095554351807, 2.8895883560180664, 1.141362190246582, 2.3919782638549805, 2.184467315673828, 2.759753704071045, 1.2551052570343018, 2.414172410964966, 2.056361675262451, 2.889265298843384, 1.162691354751587, 2.389993667602539, 2.191760540008545, 2.756077766418457, 1.2540137767791748, 2.4061079025268555, 2.0459978580474854, 2.8787803649902344, 1.2780389785766602, 2.295152425765991, 2.1902294158935547, 2.870283603668213, 1.154907464981079, 2.4234299659729004, 2.0508244037628174, 2.897245407104492, 1.1670897006988525, 2.3968544006347656, 2.188420295715332, 2.886209487915039, 1.1486656665802002, 2.410332202911377, 2.05264949798584, 2.8704867362976074, 1.5325794219970703, 2.385244369506836, 6.0848472118377686, 6.004997968673706, 4.144038915634155, 7.389598369598389, 6.086534023284912, 8.6696937084198, 4.295506000518799, 7.43621826171875, 6.081593751907349, 8.608580827713013, 6.582864046096802, 7.447704315185547, 9.939526796340942, 7.4784605503082275, 4.591534376144409, 7.2714924812316895, 6.672794580459595, 8.816043138504028, 4.572740793228149, 7.428695917129517, 6.61793851852417, 8.86240553855896, 6.471480846405029, 7.66761589050293, 9.630617618560791, 7.403171539306641, 4.52081823348999, 7.567549228668213, 6.271295070648193, 8.848710298538208, 4.5647008419036865, 7.635676383972168, 6.434226036071777, 8.826674699783325], 'rectifications_cases': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2]}
+
+c accuracy AI wrt user: [0.6521739130434783, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609, 0.6739130434782609]
+
+c accuracy user:  [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+
+c accuracy AI: [0.6086956521739131, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957, 0.6304347826086957]
+
+c accuracy_AI_interaction: [0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454, 0.5454545454545454]
+
+c accuracy_user_interaction: [0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855, 0.42857142857142855]
+
+c coverages: [1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07, 1.2863596516218902e-07]
+
+c time: [0, 3.6813008785247803, 8.356075763702393, 8.591047525405884, 8.493764400482178, 8.668955326080322, 8.485763788223267, 8.622773885726929, 8.508870363235474, 8.593118906021118, 8.641582727432251, 8.534534215927124, 8.646354913711548, 8.490294933319092, 16.015763521194458, 26.298228979110718, 26.430575370788574, 31.456200122833252, 27.361029148101807, 27.489917755126953, 31.181530237197876, 27.21688985824585, 27.469616413116455]
+
+c nodes: [3, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 1405, 3985, 3985, 3985, 3985, 3985, 3985, 3985, 3985, 3985]
+
+c cases: [None, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 3, 3, 2, 3, 2, 2, 2, 3, 3, 2]
+c nb binaries at start: [19, 15, 19, 17, 17, 25, 22, 22, 23, 22, 23, 23, 25, 22, 22]
+c nb features at start: [19, 15, 19, 17, 17, 25, 22, 22, 23, 22, 23, 23, 25, 22, 22]
+Warning: no variables in this model (and so, no generated file)!
