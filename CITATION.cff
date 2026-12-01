@@ -1,4 +1,4 @@
-cff-version: 1.0.0
+cff-version: 1.2.0
 message: "If you use this software, please cite it using the following metadata."
 title: "Designing an XAI Interface for Tree-Based ML Models"
 authors:
@@ -18,5 +18,31 @@ authors:
     given-names: "Nicolas"
     orcid: "https://orcid.org/0000-0001-7553-5657"
 version: "1.0.0"
-doi: "10.3233/FAIA240599"  # Ajoute un DOI si disponible
 date-released: "2025-10-15"
+preferred-citation:
+  type: conference-paper
+  title: "Designing an XAI Interface for Tree-Based ML Models"
+  authors:
+    - family-names: "Audemard"
+      given-names: "Gilles"
+      orcid: "https://orcid.org/0000-0003-2604-9657"
+    - family-names: "Coste-Marquis"
+      given-names: "Sylvie"
+      orcid: "https://orcid.org/0000-0003-4742-4858"
+    - family-names: "Marquis"
+      given-names: "Pierre"
+      orcid: "https://orcid.org/0000-0002-7979-6608"
+    - family-names: "Sabiri"
+      given-names: "Mehdi"
+      orcid: "https://orcid.org/0009-0003-8642-9755"
+    - family-names: "Szczepanski"
+      given-names: "Nicolas"
+      orcid: "https://orcid.org/0000-0001-7553-5657"
+  collection-title: "ECAI 2024 - 27th European Conference on Artificial Intelligence"
+  publisher:
+    name: "IOS Press"
+  volume: 392
+  start: 1075
+  end: 1082
+  doi: "10.3233/FAIA240599"
+  year: 2024
