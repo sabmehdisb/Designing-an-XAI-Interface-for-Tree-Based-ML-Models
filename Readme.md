@@ -44,4 +44,26 @@ The program outputs all information in the console.
 
 ---
 
-*Supplementary Material © 2024 | XAI Interface *
+## Citation
+
+If you use this code, please cite our paper:
+
+> Gilles Audemard, Sylvie Coste-Marquis, Pierre Marquis, Mehdi Sabiri and Nicolas Szczepanski. *Designing an XAI Interface for Tree-Based ML Models*. In ECAI 2024 – 27th European Conference on Artificial Intelligence, Frontiers in Artificial Intelligence and Applications, vol. 392, pages 1075–1082, IOS Press, 2024. [doi:10.3233/FAIA240599](https://doi.org/10.3233/FAIA240599)
+
+```bibtex
+@inproceedings{AudemardCMSS24,
+  author    = {Gilles Audemard and Sylvie Coste{-}Marquis and Pierre Marquis and Mehdi Sabiri and Nicolas Szczepanski},
+  title     = {Designing an {XAI} Interface for Tree-Based {ML} Models},
+  booktitle = {{ECAI} 2024 - 27th European Conference on Artificial Intelligence},
+  series    = {Frontiers in Artificial Intelligence and Applications},
+  volume    = {392},
+  pages     = {1075--1082},
+  publisher = {{IOS} Press},
+  year      = {2024},
+  doi       = {10.3233/FAIA240599}
+}
+```
+
+---
+
+*Supplementary Material © 2024 | XAI Interface*
