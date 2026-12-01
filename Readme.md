@@ -28,7 +28,7 @@ The outputs produced by the algorithm run in the experiments.
 ### Setup
 
 - Be sure to use a Linux OS and to use a version of Python ≥ 3.8.
-- Install Pyxai. Follow these [instructions](https://www.cril.univ-artois.fr/pyxai/documentation/installation/github/). Instead of cloning the software, please use the source provided in this archive.
+- Install PyXAI. Follow these [instructions](https://www.cril.univ-artois.fr/pyxai/documentation/installation/github/). Instead of cloning the software, please use the source provided in this archive.
 
 ### How to Use Our Program
 
